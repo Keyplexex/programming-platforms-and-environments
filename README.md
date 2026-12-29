@@ -9,3 +9,4 @@
 | [№ 3](lab-03/) | Статические и динамические библиотеки, связывание C и C++ | [README.md](lab-03/README.md) |
 | [№ 4](lab-04/) | Выравнивание структур, AoS и SoA, false sharing | [README.md](lab-04/README.md) |
 | [№ 5](lab-05/) | Mark-and-Sweep, копирующий и поколенческий сборщики | [README.md](lab-05/README.md) |
+| [№ 6](lab-06/) | Статический анализ исполняемого файла ELF | [README.md](lab-06/README.md) |
